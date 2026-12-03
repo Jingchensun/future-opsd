@@ -1,7 +1,7 @@
 <div align="center">
 <h1>Learning Video Foresight Reasoning from<br>Unlabeled Videos via On-Policy Self-Distillation</h1>
 
-[Jingchen Sun](https://jingchensun.github.io/)<sup>1*</sup>, Jiaxing Zhang<sup>6*</sup>, Qingqiao Hu<sup>2</sup>, Dingqiang Ye<sup>3</sup>, Yuqi Jia<sup>4</sup>, Yijun Liang<sup>5</sup>, Di Fu<sup>6</sup>, Yunjie Tian<sup>6</sup>, Dongdi Zhao<sup>6†</sup>, [Changyou Chen](https://cse.buffalo.edu/~changyou/)<sup>1</sup>
+[Jingchen Sun](https://jingchensun.github.io/)<sup>1</sup>, Jiaxing Zhang<sup>6</sup>, Qingqiao Hu<sup>2</sup>, Dingqiang Ye<sup>3</sup>, Yuqi Jia<sup>4</sup>, Yijun Liang<sup>5</sup>, Di Fu<sup>6</sup>, Yunjie Tian<sup>6</sup>, Dongdi Zhao<sup>6†</sup>, [Changyou Chen](https://cse.buffalo.edu/~changyou/)<sup>1</sup>
 
 <sup>1</sup> University at Buffalo &nbsp;&nbsp; <sup>2</sup> Stony Brook University &nbsp;&nbsp; <sup>3</sup> Johns Hopkins University &nbsp;&nbsp; <sup>4</sup> Duke University<br>
 <sup>5</sup> University of Maryland, College Park &nbsp;&nbsp; <sup>6</sup> Independent Researcher
@@ -11,6 +11,10 @@
 [![GitHub Project](https://img.shields.io/badge/GitHub-Project-blue?logo=github)](https://github.com/Jingchensun/future-opsd)
 [![Hugging Face Models](https://img.shields.io/badge/%F0%9F%A4%97%20Hugging%20Face-Models-ffc107)](https://huggingface.co/jsun39)
 [![License: Apache-2.0](https://img.shields.io/badge/License-Apache_2.0-yellow.svg)](https://opensource.org/licenses/Apache-2.0)
+[![Papers with Code: SOTA on TwiFF-Bench](https://paperswithcode.co/api/v1/papers/2611.26954/leaderboard-badge.svg?eval=51590&live=1)](https://paperswithcode.co/api/v1/papers/2611.26954/leaderboard-badge-link?eval=51590)
+[![Papers with Code: SOTA on SEED-Bench-R1 (L1)](https://paperswithcode.co/api/v1/papers/2611.26954/leaderboard-badge.svg?eval=51587&live=1)](https://paperswithcode.co/api/v1/papers/2611.26954/leaderboard-badge-link?eval=51587)
+[![Papers with Code: SOTA on SEED-Bench-R1 (L2)](https://paperswithcode.co/api/v1/papers/2611.26954/leaderboard-badge.svg?eval=51588&live=1)](https://paperswithcode.co/api/v1/papers/2611.26954/leaderboard-badge-link?eval=51588)
+[![Papers with Code: SOTA on SEED-Bench-R1 (L3)](https://paperswithcode.co/api/v1/papers/2611.26954/leaderboard-badge.svg?eval=51589&live=1)](https://paperswithcode.co/api/v1/papers/2611.26954/leaderboard-badge-link?eval=51589)
 </div>
 
 ## Introduction

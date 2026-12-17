@@ -218,15 +218,34 @@
   </section>
 
 
-  <!-- Intro slides: 1) background / task, 2) motivation -->
+  <!-- Intro slides: 1) demo video, 2) background / task, 3) motivation -->
   <section class="hero teaser">
     <div class="container is-max-desktop">
       <div class="hero-body">
-        <div class="intro-deck" id="intro-deck" role="region" aria-roledescription="carousel" aria-label="Background and motivation" tabindex="0">
+        <div class="intro-deck" id="intro-deck" role="region" aria-roledescription="carousel" aria-label="Demo, background and motivation" tabindex="0">
           <div class="intro-track">
 
-            <!-- Slide 1: Background -->
-            <article class="intro-slide is-active" id="intro-slide-1" role="group" aria-roledescription="slide" aria-label="1 of 2: Background">
+            <!-- Slide 1: Demo -->
+            <article class="intro-slide is-active" id="intro-slide-1" role="group" aria-roledescription="slide" aria-label="1 of 3: Demo">
+              <p class="slide-eyebrow">Demo</p>
+              <h2 class="slide-title">Future-OPSD in Action: Predicting the Right Next Step</h2>
+              <figure class="paper-figure demo-figure">
+                <video class="demo-video" autoplay muted loop playsinline controls preload="auto"
+                       poster="static/images/showcase-poster.jpg" width="1280" height="720"
+                       aria-label="Demo: given the goal of placing dough on greaseproof paper, naive OPSD jumps ahead to putting the dough down, while Future-OPSD correctly predicts picking up the greaseproof paper first, which is what actually happens next.">
+                  <source src="static/videos/future-opsd-showcase.mp4" type="video/mp4">
+                </video>
+              </figure>
+              <p class="figure-caption slide-caption">
+                The model sees only the past clip and must predict the next step toward the goal. Naive OPSD jumps ahead
+                (<em>put dough on greaseproof paper</em>), while Future-OPSD predicts the correct step
+                (<em>pick up greaseproof paper</em>), matching what actually happens next.
+              </p>
+              <p class="slide-takeaway">Foresight learned from unlabeled video alone: no annotations, no external LLM</p>
+            </article>
+
+            <!-- Slide 2: Background -->
+            <article class="intro-slide" id="intro-slide-2" role="group" aria-roledescription="slide" aria-label="2 of 3: Background">
               <p class="slide-eyebrow">Background</p>
               <h2 class="slide-title">Video Foresight Reasoning: Anticipating What Happens Next</h2>
 
@@ -271,8 +290,8 @@
               <p class="slide-takeaway">Foresight is a core capability for VLMs that act in the real world</p>
             </article>
 
-            <!-- Slide 2: Motivation -->
-            <article class="intro-slide" id="intro-slide-2" role="group" aria-roledescription="slide" aria-label="2 of 2: Motivation">
+            <!-- Slide 3: Motivation -->
+            <article class="intro-slide" id="intro-slide-3" role="group" aria-roledescription="slide" aria-label="3 of 3: Motivation">
               <p class="slide-eyebrow">Motivation</p>
               <h2 class="slide-title">Not All of the Future Is Equally Important</h2>
               <figure class="paper-figure teaser-figure">
@@ -290,8 +309,9 @@
 
           <div class="intro-nav">
             <button class="intro-arrow" type="button" data-step="-1" aria-label="Previous slide"><i class="fas fa-chevron-left" aria-hidden="true"></i></button>
-            <button class="intro-tab is-active" type="button" data-slide="0" aria-controls="intro-slide-1" aria-current="true"><span class="intro-tab-num">1</span>Background</button>
-            <button class="intro-tab" type="button" data-slide="1" aria-controls="intro-slide-2"><span class="intro-tab-num">2</span>Motivation</button>
+            <button class="intro-tab is-active" type="button" data-slide="0" aria-controls="intro-slide-1" aria-current="true"><span class="intro-tab-num">1</span>Demo</button>
+            <button class="intro-tab" type="button" data-slide="1" aria-controls="intro-slide-2"><span class="intro-tab-num">2</span>Background</button>
+            <button class="intro-tab" type="button" data-slide="2" aria-controls="intro-slide-3"><span class="intro-tab-num">3</span>Motivation</button>
             <button class="intro-arrow" type="button" data-step="1" aria-label="Next slide"><i class="fas fa-chevron-right" aria-hidden="true"></i></button>
           </div>
         </div>

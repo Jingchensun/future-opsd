@@ -1224,7 +1224,23 @@ a:focus {
 .why-green   { color: #16a34a; background: #dcfce7; }
 .why-crimson { color: #be123c; background: #ffe4e6; }
 
-/* Slide 2: motivation figure */
+/* Slide 1: demo video */
+.intro-slide .demo-figure {
+  width: 100%;
+  max-width: 720px;
+}
+
+.demo-video {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 16 / 9;
+  background: #fff;
+  border-radius: var(--border-radius);
+  box-shadow: var(--shadow-sm, 0 1px 3px rgba(0, 0, 0, 0.12));
+}
+
+/* Slide 3: motivation figure */
 .intro-slide .teaser-figure {
   max-width: 640px;
 }
@@ -1358,6 +1374,16 @@ a:focus {
   .intro-tab {
     padding: 0.35rem 0.7rem 0.35rem 0.35rem;
     font-size: 0.82rem;
+  }
+
+  /* Three tabs must fit one row on phones: drop the arrows (swipe still works) and the numbers */
+  .intro-arrow,
+  .intro-tab-num {
+    display: none;
+  }
+
+  .intro-tab {
+    padding: 0.35rem 0.8rem;
   }
 }
 

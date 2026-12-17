@@ -129,6 +129,28 @@ function setupIntroSlides() {
     const slides = Array.from(deck.querySelectorAll('.intro-slide'));
     const tabs = Array.from(deck.querySelectorAll('.intro-tab'));
     let current = Math.max(0, slides.findIndex(s => s.classList.contains('is-active')));
+    const reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+    // Videos play only while their slide is showing; with reduced motion they wait for the user.
+    if (reduceMotion) {
+        deck.querySelectorAll('video[autoplay]').forEach(video => {
+            video.removeAttribute('autoplay');
+            video.pause();
+        });
+    }
+
+    function syncVideos() {
+        slides.forEach((slide, i) => {
+            slide.querySelectorAll('video').forEach(video => {
+                if (i !== current) {
+                    video.pause();
+                } else if (!reduceMotion) {
+                    const playing = video.play();
+                    if (playing && playing.catch) playing.catch(() => {});
+                }
+            });
+        });
+    }
 
     function show(index) {
         current = (index + slides.length) % slides.length;
@@ -146,6 +168,7 @@ function setupIntroSlides() {
                 tab.removeAttribute('aria-current');
             }
         });
+        syncVideos();
     }
 
     deck.querySelectorAll('.intro-arrow').forEach(btn => {
@@ -156,6 +179,7 @@ function setupIntroSlides() {
     });
 
     deck.addEventListener('keydown', event => {
+        if (event.target.tagName === 'VIDEO') return; // arrow keys seek the video
         if (event.key === 'ArrowRight') { show(current + 1); event.preventDefault(); }
         if (event.key === 'ArrowLeft') { show(current - 1); event.preventDefault(); }
     });

@@ -1227,7 +1227,7 @@ a:focus {
 /* Slide 1: demo video */
 .intro-slide .demo-figure {
   width: 100%;
-  max-width: 720px;
+  margin: auto;  /* the video is the whole slide: centred in the deck height */
 }
 
 .demo-video {
